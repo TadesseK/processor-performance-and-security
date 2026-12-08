@@ -1,0 +1,51 @@
+{
+  "utc": "2026-11-24T10:02:19+00:00",
+  "os": "Debian GNU/Linux 13 (trixie)",
+  "kernel": "6.18.57",
+  "machine": "x86_64",
+  "cpu": {
+    "vendor_id": "AuthenticAMD",
+    "model name": "AMD EPYC 9V74 80-Core Processor",
+    "microcode": "0x1000065",
+    "bugs": "sysret_ss_attrs null_seg spectre_v1 spectre_v2 spec_store_bypass srso spectre_v2_user tsa"
+  },
+  "cpuinfo_read_error": null,
+  "status_files": {
+    "meltdown": {
+      "value": null,
+      "error": "FileNotFoundError (errno 2)"
+    },
+    "spectre_v1": {
+      "value": null,
+      "error": "FileNotFoundError (errno 2)"
+    },
+    "spectre_v2": {
+      "value": null,
+      "error": "FileNotFoundError (errno 2)"
+    }
+  },
+  "proc_status": [
+    "Speculation_Store_Bypass:\tvulnerable",
+    "SpeculationIndirectBranch:\talways enabled"
+  ],
+  "proc_status_read_error": null,
+  "lscpu_exit": 1,
+  "lscpu_message": "lscpu: failed to determine number of CPUs: /sys/devices/system/cpu/possible: No such file or directory",
+  "gcc": "gcc (Debian 14.2.0-19) 14.2.0",
+  "pinned_logical_cpu": 0,
+  "source_sha256": {
+    "page_control.c": "c20664fa842e97e91719d95989b64997d7a10b0d823e414ba7233d81b02bc714",
+    "public_dispatch.c": "36b3f281e81ca5c3d840732a97293f762ae8fa575540f55a598cf1af7bbd45e2"
+  },
+  "build_flags": {
+    "default": [
+      "-O2"
+    ],
+    "retpoline": [
+      "-O2",
+      "-mindirect-branch=thunk"
+    ]
+  },
+  "page_size_bytes": 4096,
+  "pair_order_seed": 6385
+}

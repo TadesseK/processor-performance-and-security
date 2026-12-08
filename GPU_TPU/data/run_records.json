@@ -1,0 +1,37 @@
+[
+  {
+    "device": "T4",
+    "stage": "benchmark",
+    "run_id": "benchmark_T4_20261124T113932Z_0eb1926",
+    "sha256": "63035cb184e4f0cc2f962724d726ef8077705c8e8190e627babc1a1ac2f07628",
+    "notes": [
+      "Initial Colab image paired Flax 0.11.2 with JAX 0.11.1. NNX failed importing mutable_array. The setup now tests and repairs the dependency before measuring the CNN."
+    ]
+  },
+  {
+    "device": "v5e-1",
+    "stage": "benchmark",
+    "run_id": "benchmark_v5e-1_20261124T122336Z_c36f810",
+    "sha256": "6b4613ba4873d87e84197ab7934975d41a2cf4e5d9f9fa6289f8b60984d3e13c",
+    "notes": [
+      "Flax 0.11.2 failed its NNX import: ImportError: cannot import name 'mutable_array' from 'jax._src.core' (/usr/local/lib/python3.13/dist-packages/jax/_src/core.py). Installed Flax 0.12.12 while preserving accelerator JAX."
+    ]
+  },
+  {
+    "device": "T4",
+    "stage": "gemma",
+    "run_id": "gemma_T4_20261124T142139Z_a231529",
+    "sha256": "015f2d3fefce76439d7b47e73bb9ec6f89afb6e5db10a087b05f7e2400ad71d3",
+    "notes": [
+      "The Colab model mount returned HTTP 403. An authenticated Kaggle API download retrieved the assigned preset.",
+      "Used a fresh Python process with limited host thread counts. The first kernel restarted after downloading the weights."
+    ]
+  },
+  {
+    "device": "v5e-1",
+    "stage": "gemma",
+    "run_id": "gemma_v5e-1_20261126T144229Z_a6c09b7",
+    "sha256": "d5ad85ffd8743c08eb9240ebb5e63177223c678848d12c67219f81ff52d06e53",
+    "notes": []
+  }
+]

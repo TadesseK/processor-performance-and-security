@@ -1,0 +1,22 @@
+{
+  "median_ns_per_call": {
+    "default": 1.8221015,
+    "retpoline": 7.0076269
+  },
+  "median_paired_ratio": 3.868048216403717,
+  "quartiles_paired_ratio": [
+    3.8248293736793926,
+    3.9057930414700186
+  ],
+  "pair_count": 12,
+  "pairs_slower": 12,
+  "checksum": "7451781700303705468",
+  "page_counts": {
+    "readable": {
+      "exit-0": 10
+    },
+    "no-access": {
+      "signal-11": 10
+    }
+  }
+}

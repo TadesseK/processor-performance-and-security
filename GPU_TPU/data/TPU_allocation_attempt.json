@@ -1,0 +1,19 @@
+{
+  "stage": "gemma",
+  "device_requested": "v5e-1",
+  "provider": "Google Colab free tier",
+  "checked_at_utc": "2026-11-24T14:38:10+00:00",
+  "observation": "The Active sessions dialog showed No active sessions after the measured T4 session was terminated.",
+  "allocation_response": "You cannot currently connect to a TPU due to usage limits in Colab.",
+  "current_request_training_epochs": 0,
+  "completed_tpu_workloads": [
+    "matrix multiplication",
+    "CIFAR-10 CNN"
+  ],
+  "recheck": {
+    "recorded_at_utc": "2026-11-24T15:16:15+00:00",
+    "selected_runtime": "v5e-1 TPU",
+    "provider_message": "You cannot currently connect to a TPU due to usage limits in Colab.",
+    "completed_epochs": 0
+  }
+}

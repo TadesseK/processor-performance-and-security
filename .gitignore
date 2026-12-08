@@ -1,0 +1,29 @@
+# Python and notebooks
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Credentials and local configuration
+.env
+.env.*
+kaggle.json
+
+# New experiment runs and generated binaries
+/runs/
+/Meltdown_Spectre/my_run/
+/Meltdown_Spectre/page_control
+/Meltdown_Spectre/public_dispatch
+*.o
+*.so
+
+# Local editor and operating-system files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Editable report working copies
+/editable_reports/
+~$*
